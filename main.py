@@ -68,3 +68,4 @@ print(f'Base salary: ${charlie_brown.salary}')
 charlie_brown.level = 'junior'
 charlie_brown.salary = 2500
 print(f'Updated salary: ${charlie_brown.salary}')
+
